@@ -12,7 +12,10 @@ A single static page. No build step, no dependencies, no framework.
 ```
 public/
   index.html    markup, styles and the Brand Intelligence Engine, all inline
-  og.jpg        1200x630 social card
+  share-cover-v3.jpg       1080x1080 link preview cover (og:image)
+  share-cover-wide-v3.jpg  1200x630 version for X (twitter:image)
+  video/share-cover-v3.mp4 animated cover for apps that play video previews
+  og.jpg        1200x630 social card (older, not linked)
   img/          photography and marks lifted from the official deck
     mark.png          the Sevenity logo (line-art basketball with the 7)
     favicon-*.png     64 / 192 / 512 icons built from the mark
